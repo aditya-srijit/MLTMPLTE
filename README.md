@@ -1,6 +1,6 @@
 # Machine Learning / Deep Learning Project Structure
 
-This GitHub repository provides a well-structured template for organizing your machine learning/Deep Learning (ML/DL) projects. A clear and organized project structure is essential for maintaining code readability, reproducibility, and collaboration among team members. Whether you're a seasoned ML/DL practitioner or just getting started, this project structure will help you keep your ML/DL projects organized and efficient.
+This GitHub repository provides a well-structured template for organizing your machine learning/Deep Learning projects. A clear and organized project structure is essential for maintaining code readability, reproducibility, and collaboration among team members. Whether you're a seasoned ML/DL practitioner or just getting started, this project structure will help you keep your ML/DL projects organized and efficient.
 
 # Introduction
 
